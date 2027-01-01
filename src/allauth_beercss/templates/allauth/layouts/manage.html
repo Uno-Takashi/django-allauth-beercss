@@ -1,0 +1,15 @@
+{% extends "allauth/layouts/base.html" %}
+{% block body_class %}aa-manage{% endblock %}
+{% block body %}
+    {% include "allauth_beercss/header.html" %}
+    <div class="aa-columns">
+        {% include "allauth_beercss/menu.html" %}
+        <main class="aa-main">
+            {% include "allauth_beercss/messages.html" %}
+            <div class="aa-content">
+                {% block content %}
+                {% endblock %}
+            </div>
+        </main>
+    </div>
+{% endblock %}

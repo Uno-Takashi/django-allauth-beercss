@@ -1,0 +1,134 @@
+/* The names of the frame (layout.css) for the colours of Beer CSS, and what its components do not cover. */
+:root {
+    --aa-page: var(--surface);
+    --aa-text: var(--on-surface);
+    --aa-muted: var(--on-surface-variant);
+    --aa-accent: var(--primary);
+    --aa-link: var(--primary);
+    --aa-danger: var(--error);
+}
+body {
+    overflow-x: visible;
+}
+.field:has(> :disabled) {
+    opacity: 1;
+}
+article.aa-content {
+    display: flex;
+    padding: 2rem;
+    border-radius: 1.75rem;
+}
+article > header h2 {
+    margin: 0 0 1rem;
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+article > footer.aa-actions {
+    display: flex;
+    margin-block-start: 1.5rem;
+}
+.aa-content hr {
+    align-self: stretch;
+}
+.aa-content > p a {
+    display: inline;
+}
+.button,
+button {
+    box-sizing: border-box;
+    block-size: auto;
+    min-block-size: var(--_size);
+    margin: 0;
+    border-radius: var(--_round);
+}
+.button.border.error {
+    color: var(--error) !important;
+    background: none !important;
+    border-color: var(--error);
+}
+.aa-field > :is(.aa-help, .aa-error) {
+    margin-block-start: 0.25rem;
+    padding-inline: 1rem;
+    font-size: 0.75rem;
+}
+.field.label > label {
+    overflow: hidden;
+}
+.field > input[type="file"] {
+    position: relative;
+    padding-block: 0.625rem;
+    opacity: 1;
+}
+.checkbox {
+    white-space: normal;
+}
+.chip {
+    white-space: nowrap;
+}
+.checkbox > input {
+    position: relative;
+    z-index: 2;
+}
+.checkbox > span {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+.checkbox > span::before {
+    content: "";
+    background: currentColor;
+    mask: var(--aa-box) center / contain no-repeat;
+}
+.checkbox {
+    --aa-box: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='4' y='4' width='16' height='16' rx='1' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E");
+}
+.checkbox:has(:checked) {
+    --aa-box: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm5 14L19 8l-1.4-1.4-7.6 7.6-3.6-3.6L5 12z'/%3E%3C/svg%3E");
+}
+.checkbox:has([type="radio"]) {
+    --aa-box: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E");
+}
+.checkbox:has([type="radio"]:checked) {
+    --aa-box: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23000' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3C/svg%3E");
+}
+.aa-alert {
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+}
+.aa-choices {
+    border: 0;
+}
+.aa-choices > legend {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    color: var(--on-surface-variant);
+    font-size: 0.875rem;
+}
+.aa-nav {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: stretch;
+    gap: 0.25rem;
+    white-space: normal;
+}
+@media (min-width: 56rem) {
+    .aa-nav {
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    .aa-nav .button {
+        justify-content: flex-start;
+    }
+}
+@media (forced-colors: active) {
+    .button,
+    button {
+        border: 0.0625rem solid;
+    }
+    .checkbox > span::before {
+        background: CanvasText;
+        forced-color-adjust: none;
+    }
+}
