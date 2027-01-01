@@ -1,0 +1,6 @@
+{% load allauth %}
+{% comment %} djlint:off {% endcomment %}
+<span {% if 'warning' in attrs.tags %}class="chip fill small tertiary-container"{% elif 'secondary' in attrs.tags %}class="chip small"{% elif 'success' in attrs.tags %}class="chip fill small secondary-container"{% else %}class="chip fill small primary-container"{% endif %}{% if attrs.title %} title="{{ attrs.title }}"{% endif %}>
+{% slot %}
+{% endslot %}
+</span>

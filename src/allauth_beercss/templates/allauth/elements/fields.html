@@ -1,0 +1,37 @@
+{% load allauth_beercss %}
+{% with form=attrs.form %}
+    {% if form.non_field_errors %}
+        <div class="aa-alert error-container" role="alert">{{ form.non_field_errors }}</div>
+    {% endif %}
+    {% for field in form.hidden_fields %}{{ field.errors }}{{ field }}{% endfor %}
+    {% for field in form.visible_fields %}
+        {% with kind=field|kind %}
+            {% if kind == "choices" %}
+                <fieldset class="aa-choices"{% if field.help_text %} aria-describedby="{{ field.auto_id }}_helptext"{% endif %}>
+                    <legend>{{ field.label }}</legend>
+                    {% for choice in field %}
+                        <label class="checkbox" for="{{ choice.id_for_label }}">
+                            {% include "allauth_beercss/choice.html" %}
+                            <span>{{ choice.choice_label }}</span>
+                        </label>
+                    {% endfor %}
+                    {% include "allauth_beercss/notes.html" %}
+                </fieldset>
+            {% elif kind == "checkbox" %}
+                <label class="checkbox" for="{{ field.id_for_label }}">
+                    {{ field|styled }}
+                    <span>{{ field.label }}</span>
+                </label>
+                {% include "allauth_beercss/notes.html" %}
+            {% else %}
+                <div class="aa-field">
+                    <div class="field label border{% if field.errors %} invalid{% endif %}">
+                        {{ field|styled }}
+                        <label class="active" for="{{ field.id_for_label }}">{{ field.label }}</label>
+                    </div>
+                    {% include "allauth_beercss/notes.html" %}
+                </div>
+            {% endif %}
+        {% endwith %}
+    {% endfor %}
+{% endwith %}
