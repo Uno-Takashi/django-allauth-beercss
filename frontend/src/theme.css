@@ -132,3 +132,7 @@ button {
         forced-color-adjust: none;
     }
 }
+.field > :is(input, textarea)::placeholder {
+    color: var(--aa-muted);
+    opacity: 1;
+}
