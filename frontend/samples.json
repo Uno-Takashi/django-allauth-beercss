@@ -1,0 +1,48 @@
+{
+  "stylesheet": "beercss/dist/cdn/beer.css",
+  "root": {
+    "light": "",
+    "dark": ""
+  },
+  "body": {
+    "light": "class=\"light\"",
+    "dark": "class=\"dark\""
+  },
+  "samples": {
+    "primary button": {
+      "html": "<button data-sample>POST</button>",
+      "state": "login",
+      "ours": "form button[type=submit]"
+    },
+    "outline button": {
+      "html": "<button class=\"border\" data-sample>Search</button>",
+      "state": "login",
+      "ours": "a.aa-button"
+    },
+    "destructive button": {
+      "html": "<button class=\"error\" data-sample>Delete</button>",
+      "state": "key-remove",
+      "ours": "form button[type=submit]"
+    },
+    "input": {
+      "html": "<div class=\"field label border\"><input type=\"text\" class=\"active\" data-sample><label class=\"active\">E-mail</label></div>",
+      "state": "login",
+      "ours": "input[name=login]"
+    },
+    "invalid input": {
+      "html": "<div class=\"field label border invalid\"><input type=\"text\" class=\"active\" data-sample><label class=\"active\">E-mail</label></div>",
+      "state": "signup-error",
+      "ours": "input[aria-invalid=true]"
+    },
+    "label": {
+      "html": "<div class=\"field label border\"><input type=\"text\" class=\"active\"><label class=\"active\" data-sample>E-mail</label></div>",
+      "state": "login",
+      "ours": "label[for=id_login]"
+    },
+    "table": {
+      "html": "<table><tbody><tr><td data-sample>1</td></tr></tbody></table>",
+      "state": "sessions",
+      "ours": "td"
+    }
+  }
+}
