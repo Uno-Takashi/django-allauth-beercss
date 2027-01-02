@@ -38,7 +38,7 @@ classifiers = [
 
 [project.urls]
 Documentation = "https://github.com/Uno-Takashi/django-allauth-beercss/tree/main/docs"
-Preview = "https://uno-takashi.github.io/django-allauth-beercss/"
+Preview = "https://django-allauth-beercss.u-not.app/"
 Changelog = "https://github.com/Uno-Takashi/django-allauth-beercss/blob/main/CHANGELOG.md"
 Source = "https://github.com/Uno-Takashi/django-allauth-beercss"
 Issues = "https://github.com/Uno-Takashi/django-allauth-beercss/issues"

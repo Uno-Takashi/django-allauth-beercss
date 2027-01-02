@@ -1,7 +1,7 @@
 # django-allauth-beercss
 
 [![CI](https://github.com/Uno-Takashi/django-allauth-beercss/actions/workflows/ci.yml/badge.svg)](https://github.com/Uno-Takashi/django-allauth-beercss/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Funo-takashi.github.io%2Fdjango-allauth-beercss%2Fcoverage%2Fbadge.json)](https://uno-takashi.github.io/django-allauth-beercss/coverage/)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fdjango-allauth-beercss.u-not.app%2Fcoverage%2Fbadge.json)](https://django-allauth-beercss.u-not.app/coverage/)
 [![PyPI](https://img.shields.io/pypi/v/django-allauth-beercss)](https://pypi.org/project/django-allauth-beercss/)
 
 The pages of [django-allauth](https://allauth.org) in the design of [Beer CSS](https://www.beercss.com): sign in, sign up, e-mail
@@ -15,7 +15,7 @@ addresses, two-factor authentication, social accounts, sessions and the consent 
 - **Light and dark**, following the system of the visitor or fixed.
 - **Tested** on all pages in Chromium, Firefox and WebKit: contrast, labels, phones, and nothing of allauth lost.
 
-[Look at all pages in the preview](https://uno-takashi.github.io/django-allauth-beercss/).
+[Look at all pages in the preview](https://django-allauth-beercss.u-not.app/).
 
 ## Installation
 
